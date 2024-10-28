@@ -37,3 +37,27 @@ IntelliJ(Android Studio)에서는 터미널을 이용하는 것보다 더 쉽게
 위 이미지처럼 실행 창에 Lint 관련 옵션이 추가되어, 쉽게 실행할 수 있습니다.
 
 이렇게 Lint를 활용하면 팀 전체의 코드 품질을 향상시키고, 일관된 스타일을 유지하는 데 큰 도움이 됩니다.
+
+## Android Studio 설정
+
+### 커밋시 자동 적용 
+
+Settings > Version Control > Commit
+
+![image](https://github.com/user-attachments/assets/4e41b0ce-d81d-4a47-85cc-aa2816e3b6d6)
+
+- [x] Reformat code(체크 추천: 코드 자동 정렬)
+- [x] Optimize imports(체크 추천: 사용하지 않는 import 제거)
+
+cleanup은 조금 위험할 수 있음
+
+### EOF(파일 끝에 빈 줄 추가)
+
+[EOF가 필요한 이유](https://velog.io/@joon6093/%EA%B3%B5%EB%B6%80%EC%A0%95%EB%A6%AC-No-newline-at-a-end-of-file)
+
+Settings > Editor > General > On Save
+
+![image](https://github.com/user-attachments/assets/92eea1fc-f735-4f9d-883e-cca16f74715b)
+
+- [x] Remove trailing blank lines at the end of the file(체크 추천: 파일 끝에 빈 줄이 많다면 제거)
+- [x] Ensure every file ends with a line break(체크 추천: 파일 끝에 빈 줄이 없다면 추가)
