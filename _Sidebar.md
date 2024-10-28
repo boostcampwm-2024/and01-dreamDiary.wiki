@@ -21,7 +21,7 @@
 </details>
 
 <details>
-<summary>👨‍🏫멘토링 일지</summary>
+<summary><b>👨‍🏫멘토링 일지</b></summary>
 
 - [Week01](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%92%A1-Tips!)
 
