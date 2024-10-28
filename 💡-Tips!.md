@@ -38,7 +38,7 @@ IntelliJ(Android Studio)에서는 터미널을 이용하는 것보다 더 쉽게
 
 이렇게 Lint를 활용하면 팀 전체의 코드 품질을 향상시키고, 일관된 스타일을 유지하는 데 큰 도움이 됩니다.
 
-## Android Studio 설정
+## 🤖 Android Studio 설정
 
 ### 커밋시 자동 적용 
 
