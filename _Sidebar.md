@@ -6,6 +6,28 @@
 
 ## 🧾회의록
 
-### 🖊️데일리 스크럼
-### 🖋️멘토링 일지
-### 🤔회고
+<details>
+<summary><b>🖊️데일리 스크럼</b></summary>
+
+- [Week01-Day01](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%92%A1-Tips!)
+
+</details>
+
+<details>
+<summary><b>🏃스프린트 회의</b></summary>
+
+- [Week01](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%92%A1-Tips!)
+
+</details>
+
+<details>
+<summary>👨‍🏫멘토링 일지</summary>
+
+- [Week01](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%92%A1-Tips!)
+
+</details>
+
+<details>
+<summary><b>🤔회고</b></summary>
+
+</details>
