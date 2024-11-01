@@ -16,7 +16,9 @@
 - 개인 공부 문서화해서 위키에 공유하기
 
 <div align="center">
+
 ![WooDanceGIF](https://github.com/user-attachments/assets/76d082ab-5f13-47d7-b613-5fb144bc43d9)
+
 </div>
 
 
