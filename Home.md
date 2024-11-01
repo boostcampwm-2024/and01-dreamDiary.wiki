@@ -10,3 +10,4 @@
 ## 🔗 Links
 
 - [🎨 Figma](https://www.figma.com/design/p2ChI1lMCpQfqflBCPCV2K)
+- [🌺 FigJam](https://www.figma.com/board/F7FxS48V7D1aRFK6E9RoOY/%ED%94%BC%EA%B7%B8%EC%9E%BC)
