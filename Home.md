@@ -8,6 +8,5 @@
 |                 [@flashdragon](https://github.com/flashdragon)                 |                    [@minwooch](https://github.com/minwooch)                    |                      [@ruh0n](https://github.com/ruh0n)                      |                    [@easyhak](https://github.com/easyhak)                    |
 
 ## 🔗 Links
-
-- [🎨 Figma](https://www.figma.com/design/p2ChI1lMCpQfqflBCPCV2K)
+- [🎨 Figma](https://www.figma.com/design/qMbsZhnw2uPjOKdiBhffFJ/And01?node-id=6-566&t=4IUP03SIGZ6iONRh-1)
 - [🌺 FigJam](https://www.figma.com/board/F7FxS48V7D1aRFK6E9RoOY/%ED%94%BC%EA%B7%B8%EC%9E%BC)
