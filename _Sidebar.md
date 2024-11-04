@@ -9,25 +9,29 @@
 <details>
 <summary><b>🖊️데일리 스크럼</b></summary>
 
-- [Week01-Day01](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%92%A1-Tips!)
+- [Week01-Day02](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/Day02-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Week01-Day03](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/Day03-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Week01-Day04](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/Day04-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
 <details>
 <summary><b>🏃스프린트 회의</b></summary>
 
-- [Week01](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%92%A1-Tips!)
+- [Week01](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/Week02%E2%80%90%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 
 </details>
 
 <details>
 <summary><b>👨‍🏫멘토링 일지</b></summary>
 
-- [Week01](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%92%A1-Tips!)
+- [Week01](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/Week01%E2%80%90%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
 
 </details>
 
 <details>
 <summary><b>🤔회고</b></summary>
+
+- [Week01](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/Week1-%ED%9A%8C%EA%B3%A0)
 
 </details>
