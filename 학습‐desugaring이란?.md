@@ -32,7 +32,8 @@ java8의 주요 기능으로는 `Lambda Expression`, `Method References`, `java.
 
 desugaring 과정은 아래 사진과 같이 진행된다. 
 
-![image.png](image.png)
+![image](https://github.com/user-attachments/assets/d612a20d-d6b9-49ae-8bfe-d0ff2472b768)
+
 
 AGP는 java8의 일부 기능을 기본적으로 지원해준다. 
 
@@ -135,13 +136,15 @@ fun Greeting(
 
 이렇게 한뒤 API 26으로 실행결과
 
-![image.png](image%201.png)
+![image](https://github.com/user-attachments/assets/62c95042-c283-41a3-8a95-a06023f4b172)
+
 
 문제 없이 잘 나오는 것을 확인할 수 있었다.
 
 마찬가지로 java17 버전부터 나온 record 문법을 사용해도 빌드는 잘 되는 것을 확인했다.
 
 그런데 여러가지 실험을 하는 중에 java17 문법부터 추가된 stream.toList()가 실행이 안되는 것을 알 수 있었다. 이 부분에 대해서는 추측이지만 17버전 문법도 전부다 지원하지는 않는 것 같다.
+
 
 **Reference**
 https://developer.android.com/studio/write/java8-support
