@@ -35,3 +35,9 @@
 - [Week01](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/Week1-%ED%9A%8C%EA%B3%A0)
 
 </details>
+
+## 🗝트러블 슈팅
+
+## 🎀학습
+
+- [desugaring이란?]()
