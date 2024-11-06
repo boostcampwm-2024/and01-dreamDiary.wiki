@@ -42,4 +42,4 @@
 
 ## 🎀학습
 
-- [desugaring이란?]()
+- [desugaring이란?](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%95%99%EC%8A%B5%E2%80%90desugaring%EC%9D%B4%EB%9E%80)
