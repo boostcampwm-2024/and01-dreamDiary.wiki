@@ -9,9 +9,11 @@
 <details>
 <summary><b>🖊️데일리 스크럼</b></summary>
 
-- [Week01-Day02](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/Day02-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [Week01-Day03](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/Day03-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [Week01-Day04](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/Day04-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Week01-화](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/1%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Week01-수](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Week01-목](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/1%EC%A3%BC%EC%B0%A8-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Week02-화](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/2%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Week02-수](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/2%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
