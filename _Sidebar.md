@@ -1,7 +1,7 @@
 ## 🛌드림 다이어리
-👋 [프로젝트 소개]()  
+👋 [프로젝트 소개](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki)  
 🎨 [기획 및 디자인](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%8E%A8-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8)  
-💡 [기술 및 스택]()
+💡 [기술 스택](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%92%A1-%EA%B8%B0%EC%88%A0-%EB%B0%8F-%EC%8A%A4%ED%83%9D)
 
 ## 👤팀 문화
 🤙 [그라운드 룰](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%A4%99%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
