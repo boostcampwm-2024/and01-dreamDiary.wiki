@@ -1,3 +1,8 @@
+## 🛌드림 다이어리
+👋 [프로젝트 소개]()  
+🎨 [기획 및 디자인]()  
+💡 [기술 및 스택]()
+
 ## 👤팀 문화
 🤙 [그라운드 룰](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%A4%99%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
 🙏 [깃 커밋 컨벤션](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%99%8F-%EA%B9%83-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)  
