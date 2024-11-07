@@ -1,6 +1,6 @@
 ## 🛌드림 다이어리
 👋 [프로젝트 소개]()  
-🎨 [기획 및 디자인]()  
+🎨 [기획 및 디자인](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%8E%A8-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8)  
 💡 [기술 및 스택]()
 
 ## 👤팀 문화
