@@ -18,3 +18,8 @@
 - 진행 상황을 수치화하여 기록
 - 기획 및 계획 수립 철저히
 - 다음주에는 배포 시도해보기
+
+![image](https://github.com/user-attachments/assets/61bae9e2-cc58-4cfa-b0a6-78e943e0f602)  
+![image](https://github.com/user-attachments/assets/b06ae373-5c9b-4720-a101-49576d6c927b)
+
+
