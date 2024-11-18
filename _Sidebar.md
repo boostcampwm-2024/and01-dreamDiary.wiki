@@ -33,7 +33,7 @@
 <details>
 <summary><b>🏃스프린트 회의</b></summary>
 
-- [Week01](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/Week02%E2%80%90%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
+- [Week02](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/Week02%E2%80%90%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 
 </details>
 
