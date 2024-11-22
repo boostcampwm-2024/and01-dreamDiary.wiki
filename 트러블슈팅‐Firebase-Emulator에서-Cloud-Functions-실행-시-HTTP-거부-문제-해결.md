@@ -1,6 +1,7 @@
 동기화를 구현하기 위해 firebase emulator를 사용하여 Cloud Functions를 로컬에서 테스트하려고 했는데 INTERNAL_ERROR 가 지속해서 발생했습니다.
 
-firebase emulator는 firbase 서비스를 배포하지 않고도 로컬에서 테스트할 수 있게 해주는 기능을 제공합니다. 
+firebase emulator는 firbase 서비스들을 배포하지 않고도 로컬에서 테스트할 수 있게 해주는 기능을 제공합니다.
+
 저희는 cloud functions 동작여부를 테스트할 때 계속해서 배포하면서 작업할 수 없었기에 firebase emulator를 이용하여 작업을 진행하려 했습니다.
 
 제가 하려고 한 작업은 다음과 같습니다.
@@ -15,4 +16,4 @@ firebase emulator는 firbase 서비스를 배포하지 않고도 로컬에서 �
 
 이에 `AndroidManifest.xml` 파일을 android:usesCleartextTraffic="true"로 수정하였더니 해결되었습니다.
 
-좀 허탈한 에러였네요
+좀 허탈한 에러였네요.
