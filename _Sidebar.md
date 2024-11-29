@@ -61,6 +61,8 @@
 ## 🗝트러블 슈팅
 - [Firebase Emulator에서 Cloud Functions 실행 시 HTTP 거부 문제](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%E2%80%90Firebase-Emulator%EC%97%90%EC%84%9C-Cloud-Functions-%EC%8B%A4%ED%96%89-%EC%8B%9C-HTTP-%EA%B1%B0%EB%B6%80-%EB%AC%B8%EC%A0%9C)
 - [동기화 전략 정하기](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%E2%80%90%EB%8F%99%EA%B8%B0%ED%99%94-%EC%A0%84%EB%9E%B5-%EC%A0%95%ED%95%98%EA%B8%B0)
+- [하위 API에서 구글 로그인 오류](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%E2%80%90%ED%95%98%EC%9C%84-API%EC%97%90%EC%84%9C-%EA%B5%AC%EA%B8%80-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%98%A4%EB%A5%98)
+
 ## 🎀학습
 
 - [desugaring이란?](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%95%99%EC%8A%B5%E2%80%90desugaring%EC%9D%B4%EB%9E%80)
