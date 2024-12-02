@@ -63,7 +63,7 @@
 - [동기화 전략 정하기](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%E2%80%90%EB%8F%99%EA%B8%B0%ED%99%94-%EC%A0%84%EB%9E%B5-%EC%A0%95%ED%95%98%EA%B8%B0)
 - [구글 로그인 오류 옛날 안드로이드 context 문제](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%E2%80%90%EA%B5%AC%EA%B8%80-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%98%A4%EB%A5%98--%EC%98%9B%EB%82%A0-%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-context-%EB%AC%B8%EC%A0%9C)
 - [ForegroundServiceStartNotAllowedException이 발생하는 문제]()
-- [로그인 listener 부재]()
+- [로그인 listener 부재](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85%E2%80%90-%EB%A1%9C%EA%B7%B8%EC%9D%B8-listener-%EB%B6%80%EC%9E%AC)
 
 ## 🎀학습
 
