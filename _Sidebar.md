@@ -77,5 +77,5 @@
 - [desugaring이란?](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%95%99%EC%8A%B5%E2%80%90desugaring%EC%9D%B4%EB%9E%80)
 - [android CI 적용기](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%95%99%EC%8A%B5%E2%80%90android-CI-%EC%A0%81%EC%9A%A9%EA%B8%B0)
 - [브로드캐스트 리시버](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%95%99%EC%8A%B5%E2%80%90%EB%B8%8C%EB%A1%9C%EB%93%9C%EC%BA%90%EC%8A%A4%ED%8A%B8-%EB%A6%AC%EC%8B%9C%EB%B2%84)
-- - [Channel, SharedFlow, StateFlow](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%95%99%EC%8A%B5%E2%80%90Channel,-SharedFlow,-StateFlow)
+- [Channel, SharedFlow, StateFlow](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%95%99%EC%8A%B5%E2%80%90Channel,-SharedFlow,-StateFlow)
 - [Build Logic 적용하기](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%95%99%EC%8A%B5%E2%80%90build-logic-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
