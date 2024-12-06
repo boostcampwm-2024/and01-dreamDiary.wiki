@@ -1,9 +1,9 @@
 ## 🛌드림 다이어리
 
-👋 [프로젝트 소개](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki)  
-📺 [주요 기능](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%93%BA-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
-🎨 [기획 및 디자인](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%8E%A8-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8)  
-💡 [기술 스택](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%92%A1-%EA%B8%B0%EC%88%A0-%EB%B0%8F-%EC%8A%A4%ED%83%9D)
+👋 [프로젝트 소개](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki)   
+📺 [주요 기능](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%93%BA-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)  
+🎨 [기획 및 디자인](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%8E%A8-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8)    
+💡 [기술 스택](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%F0%9F%92%A1-%EA%B8%B0%EC%88%A0-%EB%B0%8F-%EC%8A%A4%ED%83%9D)  
 
 ## 👤팀 문화
 
@@ -81,4 +81,3 @@
 - [android CI 적용기](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%95%99%EC%8A%B5%E2%80%90android-CI-%EC%A0%81%EC%9A%A9%EA%B8%B0)
 - [브로드캐스트 리시버](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%95%99%EC%8A%B5%E2%80%90%EB%B8%8C%EB%A1%9C%EB%93%9C%EC%BA%90%EC%8A%A4%ED%8A%B8-%EB%A6%AC%EC%8B%9C%EB%B2%84)
 - [Channel, SharedFlow, StateFlow](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%95%99%EC%8A%B5%E2%80%90Channel,-SharedFlow,-StateFlow)
-- [Build Logic 적용하기](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/%ED%95%99%EC%8A%B5%E2%80%90build-logic-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
