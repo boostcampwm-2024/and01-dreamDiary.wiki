@@ -38,10 +38,11 @@
 - [Week05-수](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/5%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Week05-목](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/5%EC%A3%BC%EC%B0%A8-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
-- [Week06-](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/6%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Week06-수](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/6%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 
 <details>
+
 <summary><b>🏃스프린트 회의</b></summary>
 
 - [Week02](https://github.com/boostcampwm-2024/and01-dreamDiary/wiki/Week02%E2%80%90%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
